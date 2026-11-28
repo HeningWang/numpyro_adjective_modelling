@@ -169,7 +169,7 @@ p_order <- interval_panel(filter(cells, fit == "production_size_first"),
   facet_wrap(~ pair, nrow = 1, scales = "free_x") +
   scale_y_continuous(labels = percent_format(accuracy = 1), limits = c(0, 1), breaks = c(0, .5, 1))
 
-production <- p_selection / (p_order + plot_spacer() + plot_layout(widths = c(2, 1))) +
+production <- p_selection / (plot_spacer() + p_order + plot_spacer() + plot_layout(widths = c(.5, 2, .5))) +
   plot_layout(heights = c(1.6, 1))
 save_csp_pdf(production, "figures/production_pairs.pdf", 10, 9.8)
 
