@@ -1,0 +1,4 @@
+parameter_1,parameter_2,posterior_mean_correlation,posterior_median_correlation,posterior_q025,posterior_q975
+Pragmatic optimality,Successive-choice contribution,-0.006590892303069065,-0.004557557488483275,-0.11347132347698019,0.08813494265867163
+Pragmatic optimality,Stable-order weighting,-0.012105513592346422,-0.01176199045725352,-0.1183736980747879,0.0910338277635583
+Successive-choice contribution,Stable-order weighting,0.2356292695523349,0.2351117357646263,0.15061393766053555,0.3184125493225473

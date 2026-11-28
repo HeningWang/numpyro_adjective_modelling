@@ -181,9 +181,24 @@ slider <- cells %>%
   mutate(study = factor(fit, levels = c("study2a_slider", "study2b_slider"),
                         labels = c("Slider\nstudy", "Replication")))
 
-p_slider <- interval_panel(slider, "Centred rating", NULL, hline = 0) +
+# Name the order each end of the rating scale favours, per pair.
+POLE_Y <- c(top = .54, bottom = -.32)
+slider_poles <- tibble(
+  pair = factor(PAIR_LABELS, levels = PAIR_LABELS),
+  top = c("Size first", "Size first", "Colour first"),
+  bottom = c("Colour first", "Form first", "Form first")
+) %>%
+  pivot_longer(c(top, bottom), names_to = "end", values_to = "label") %>%
+  mutate(y = POLE_Y[end], vjust = ifelse(end == "top", 1, 0)) %>%
+  crossing(study = levels(slider$study)) %>%
+  mutate(study = factor(study, levels = levels(slider$study)))
+
+p_slider <- interval_panel(slider, "Order preference\n(centred rating)", NULL, hline = 0) +
+  geom_text(data = slider_poles, aes(x = -Inf, y = y, label = label, vjust = vjust),
+            hjust = -.06, size = PRINT_TEXT / .pt, fontface = "italic",
+            colour = CSP_COLORS[["text"]], inherit.aes = FALSE) +
   facet_grid(study ~ pair, scales = "free_x") +
-  scale_y_continuous(breaks = c(-.2, 0, .2, .4))
+  scale_y_continuous(breaks = c(-.2, 0, .2, .4), limits = c(-.33, .55))
 save_csp_pdf(p_slider, "figures/slider_pairs.pdf", 10, 6.6)
 
 # -----------------------------------------------------------------------------

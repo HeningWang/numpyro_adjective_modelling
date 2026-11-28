@@ -1,0 +1,2 @@
+colour_reliability,contrast,estimate_elpd,posterior_mean,credible_lower_95,credible_upper_95,probability_positive,participant_count,posterior_draws,seed
+0.75,K-UPD-HO minus K-HO,-48.26910920050428,-48.27376844628557,-67.71031652123035,-30.78351205126832,0.0,113,200000,20260906
