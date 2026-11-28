@@ -1,0 +1,21 @@
+{
+  "chains": 4,
+  "divergences": 0,
+  "draws_per_chain": 1000,
+  "fit_id": "study2b_slider",
+  "likelihood": "gaussian",
+  "max_rhat": 1.0,
+  "maximum_num_steps": 367,
+  "min_bfmi": 0.6344829451902783,
+  "min_ess_bulk": 1393.0,
+  "min_ess_tail": 1611.0,
+  "n_chains": 4,
+  "n_items": 0,
+  "n_observations": 8379,
+  "n_participants": 104,
+  "samples": 1000,
+  "seed": 3405,
+  "target_accept": 0.9,
+  "tree_depth_hits": 0,
+  "warmup": 1000
+}

@@ -1,0 +1,143 @@
+fit,pair,contrast,median,lower,upper,p_positive
+production_redundant,size_colour,size sufficient minus both necessary,0.2629689476654835,0.17469604501989325,0.34789078845800614,1.0
+production_redundant,size_colour,both necessary minus colour sufficient,0.0607445446248385,-0.03896621880526442,0.15025636676118997,0.88575
+production_redundant,size_colour,colour sufficient minus size sufficient,-0.32170146396100463,-0.4054968433796904,-0.22666659097487993,0.0
+production_redundant,size_colour,colour sufficient,0.32601788520467234,0.26327843838134585,0.3927660430998749,1.0
+production_redundant,size_form,size sufficient minus both necessary,0.22837970661075224,0.13737436465203107,0.3200855508031023,1.0
+production_redundant,size_form,both necessary minus form sufficient,0.03495652888746004,-0.05709469112777705,0.12356556115215164,0.77625
+production_redundant,size_form,form sufficient minus size sufficient,-0.2633443779139286,-0.35393985138698286,-0.1723881043193116,0.0
+production_redundant,size_form,form sufficient,0.3056888306512964,0.2439444381900345,0.37115297598009245,1.0
+production_redundant,colour_form,colour sufficient minus both necessary,0.2132729965316924,0.13200608076566983,0.2906821732700612,1.0
+production_redundant,colour_form,both necessary minus form sufficient,-0.18487761062741204,-0.26386698843685097,-0.1122387936247388,0.0
+production_redundant,colour_form,form sufficient minus colour sufficient,-0.02804143776721177,-0.11541142317696326,0.06897075931611266,0.2925
+production_redundant,colour_form,form sufficient,0.31996073429991945,0.25950554024602485,0.38752756166260516,1.0
+production_redundant,size_colour,size: small minus large size difference,0.2772469513263403,0.1854074829531906,0.3687002398865254,1.0
+production_redundant,size_colour,both: small minus large size difference,0.03431372873004984,-0.062062037884359926,0.13106608735726338,0.76225
+production_redundant,size_colour,colour: small minus large size difference,0.07989304682726278,-0.043843726583507214,0.19802426802931908,0.90025
+production_redundant,size_form,size: small minus large size difference,0.050724448918887,-0.04472040471547821,0.14418470512924256,0.854
+production_redundant,size_form,both: small minus large size difference,0.08354613359254817,-0.01576700857431496,0.17946198566524013,0.94675
+production_redundant,size_form,form: small minus large size difference,0.04100740624692381,-0.07236052762334352,0.1566609241046219,0.7655
+production_redundant,colour_form,colour: small minus large size difference,0.06284720111386727,-0.05672045934071645,0.18012084228624384,0.8545
+production_redundant,colour_form,both: small minus large size difference,-0.016183912172986432,-0.08847465239047851,0.05263146616193363,0.32575
+production_redundant,colour_form,form: small minus large size difference,0.059657373441862116,-0.05972558841843313,0.1710777761311948,0.84625
+production_redundant,size_pairs,size sufficient: small minus large size difference,0.1641813664757485,0.09741570870448515,0.2292279393415249,1.0
+production_redundant,size_pairs,all displays: small minus large size difference,0.09437486350818827,0.05264183929299165,0.13515848847603174,1.0
+production_redundant,size_pairs,size-sufficient advantage: small minus large size difference,0.10475557659850518,0.021094999319152978,0.19172693307254252,0.991
+production_redundant,colour_form,form-sufficient advantage: small minus large size difference,0.035454919148501574,-0.10111730869524038,0.16418923579401207,0.69675
+production_omission,size_colour,size sufficient minus both necessary,-0.26521448710342344,-0.3733372129618999,-0.14900776334188687,0.0
+production_omission,size_colour,both necessary minus colour sufficient,0.42551475448219633,0.33029540316497275,0.5177876353524768,1.0
+production_omission,size_colour,colour sufficient minus size sufficient,-0.16101910200825253,-0.2368599457310258,-0.09232193722145404,0.0
+production_omission,size_colour,colour sufficient,0.047571980031649246,0.025793515476179835,0.08422420275195672,1.0
+production_omission,size_form,size sufficient minus both necessary,-0.06599721996752023,-0.17225390265509946,0.05151432256662624,0.1295
+production_omission,size_form,both necessary minus form sufficient,0.25756130915469516,0.1691155210011984,0.3459474201019432,1.0
+production_omission,size_form,form sufficient minus size sufficient,-0.19385695369743375,-0.2808385264319533,-0.10728042942243818,0.0
+production_omission,size_form,form sufficient,0.07780512589439109,0.04594335672169573,0.12666618703701182,1.0
+production_omission,colour_form,colour sufficient minus both necessary,-0.07249913857104953,-0.1344726046968928,-0.027479033741877337,0.00025
+production_omission,colour_form,both necessary minus form sufficient,0.09262935396626337,0.05289913400684479,0.15108584151083967,1.0
+production_omission,colour_form,form sufficient minus colour sufficient,-0.020086982398053697,-0.04889332724276381,0.0009617064671204982,0.03075
+production_omission,colour_form,form sufficient,0.01133793284813544,0.004253507075258686,0.0267568610356117,1.0
+production_omission,size_colour,size: small minus large size difference,-0.08335962910946418,-0.15981760243010695,-0.01445580527786635,0.0125
+production_omission,size_colour,both: small minus large size difference,0.10224057315152693,0.012084123368541942,0.18777626258609656,0.988
+production_omission,size_colour,colour: small minus large size difference,0.02849962217374491,0.00262103048787947,0.06454265228056692,0.9835
+production_omission,size_form,size: small minus large size difference,0.1260199043220725,0.05397257887988031,0.20369311356587255,0.999
+production_omission,size_form,both: small minus large size difference,-0.18965253859206205,-0.2726146983619509,-0.10627256470573918,0.0
+production_omission,size_form,form: small minus large size difference,-0.054693395076223346,-0.09992300357966072,-0.02379674680292343,0.0
+production_omission,colour_form,colour: small minus large size difference,-0.009264833867025233,-0.038995972559681194,0.015779671056402607,0.2355
+production_omission,colour_form,both: small minus large size difference,0.003689223623369868,-0.048520366432439434,0.052144921732765206,0.552
+production_omission,colour_form,form: small minus large size difference,0.002016830881274331,-0.015586014971468831,0.02131338008426278,0.6055
+production_omission,size_pairs,size sufficient: small minus large size difference,0.02123969574546168,-0.03331961660564632,0.07529442277291723,0.7835
+production_omission,size_pairs,all displays: small minus large size difference,-0.01192280531552471,-0.04052180518919414,0.01563431453005567,0.204
+production_omission,size_pairs,size-sufficient advantage: small minus large size difference,0.04980997286442337,-0.010771978170000222,0.11281337714072101,0.94775
+production_omission,colour_form,form-sufficient advantage: small minus large size difference,0.00544184974894793,-0.02775399970634918,0.03891236170271981,0.624
+production_conventional,size_colour,size sufficient minus both necessary,0.021236093584513005,-0.03500540083371233,0.07678157115512016,0.78175
+production_conventional,size_colour,both necessary minus colour sufficient,-0.007361312540155429,-0.07110197559674986,0.06921400683207389,0.42075
+production_conventional,size_colour,colour sufficient minus size sufficient,-0.013596020349122773,-0.09122721503946953,0.05318766730480467,0.34625
+production_conventional,size_colour,colour sufficient,0.8691196133011072,0.7990276539656835,0.917234861342925,1.0
+production_conventional,size_form,size sufficient minus both necessary,0.008986699750934246,-0.043519530389407625,0.06434561447428712,0.627
+production_conventional,size_form,both necessary minus form sufficient,0.059766763368128084,-0.012342009345603392,0.13606380071409693,0.94275
+production_conventional,size_form,form sufficient minus size sufficient,-0.06923821028270966,-0.1481607815701097,0.0041355293854911076,0.033
+production_conventional,size_form,form sufficient,0.8224858436898839,0.7514392085026873,0.8808213283760797,1.0
+production_conventional,colour_form,colour sufficient minus both necessary,-0.02353371585405456,-0.09333298601696234,0.03454792100192476,0.22375
+production_conventional,colour_form,both necessary minus form sufficient,0.06000680158026056,-0.0057643555187291435,0.13264107196616023,0.96425
+production_conventional,colour_form,form sufficient minus colour sufficient,-0.03694301798545635,-0.11745413183416242,0.045316900092032916,0.183
+production_conventional,colour_form,form sufficient,0.8388376875769632,0.7723858070580065,0.8917404571269981,1.0
+production_conventional,size_colour,size: small minus large size difference,-0.021340946196108324,-0.09377049029420634,0.05769830539261678,0.27825
+production_conventional,size_colour,both: small minus large size difference,-0.040025343628644905,-0.1144752910377724,0.03492722955665282,0.1295
+production_conventional,size_colour,colour: small minus large size difference,0.03202266880063326,-0.07035054480280707,0.1475924633664382,0.717
+production_conventional,size_form,size: small minus large size difference,-0.004666735098948438,-0.07595442391844585,0.06651876054693022,0.44475
+production_conventional,size_form,both: small minus large size difference,0.008028096846285915,-0.06195167335355963,0.08191103568087778,0.5885
+production_conventional,size_form,form: small minus large size difference,0.11802931785404824,-0.006590863209991127,0.247883249157146,0.97075
+production_conventional,colour_form,colour: small minus large size difference,0.08272676011308222,-0.015331860657776874,0.1930878836521606,0.95125
+production_conventional,colour_form,both: small minus large size difference,0.00802349403345981,-0.05340101381469765,0.06960453271391781,0.60275
+production_conventional,colour_form,form: small minus large size difference,0.026242028703372777,-0.08710749405347469,0.14224691268054074,0.677
+production_conventional,size_pairs,size sufficient: small minus large size difference,-0.013529517998656537,-0.06324660920875812,0.04101297162872431,0.30375
+production_conventional,size_pairs,all displays: small minus large size difference,0.01570564062874117,-0.020297892021115822,0.053887149322090856,0.803
+production_conventional,size_pairs,size-sufficient advantage: small minus large size difference,-0.042269365598638475,-0.11304511842735379,0.026651093057859395,0.112
+production_conventional,colour_form,form-sufficient advantage: small minus large size difference,-0.0205735329518148,-0.14561751008861068,0.10774069633483391,0.38175
+study2a_slider,size_colour,size sufficient minus both necessary,0.09677539020776749,0.04964456148445606,0.14430571105331183,1.0
+study2a_slider,size_colour,both necessary minus colour sufficient,0.17128564440645278,0.10693575218319892,0.23656956081104,1.0
+study2a_slider,size_colour,colour sufficient minus size sufficient,-0.2687313442584127,-0.3312923485878855,-0.20537486849352718,0.0
+study2a_slider,size_colour,colour sufficient,0.051518936175853014,-0.0024544860236346716,0.10480087967589499,0.9685
+study2a_slider,size_form,size sufficient minus both necessary,0.08201894164085388,0.038425362668931484,0.12726731151342394,1.0
+study2a_slider,size_form,both necessary minus form sufficient,0.16676783375442028,0.10303260982036591,0.2300740212900564,1.0
+study2a_slider,size_form,form sufficient minus size sufficient,-0.24911433085799217,-0.31143775248201566,-0.1867813658900559,0.0
+study2a_slider,size_form,form sufficient,0.07949876971542835,0.025327801355160776,0.13395232940092686,0.998
+study2a_slider,colour_form,colour sufficient minus both necessary,0.12254456803202629,0.0715782850049436,0.17171151207294316,1.0
+study2a_slider,colour_form,both necessary minus form sufficient,0.1591871539130807,0.10246009347029031,0.21576433158479633,1.0
+study2a_slider,colour_form,form sufficient minus colour sufficient,-0.28186663007363677,-0.33785334322601557,-0.22651934223249554,0.0
+study2a_slider,colour_form,form sufficient,-0.08533105626702309,-0.13055425956845285,-0.04186733569949865,0.0
+study2a_slider,size_colour,size: small minus large size difference,-0.04068046808242798,-0.10193625763058663,0.01991491168737414,0.087
+study2a_slider,size_colour,both: small minus large size difference,0.04104036092758179,-0.033046791702508925,0.11331875473260881,0.87
+study2a_slider,size_colour,colour: small minus large size difference,0.019039267674088478,-0.08285937905311584,0.1340407996089198,0.6415
+study2a_slider,size_form,size: small minus large size difference,-0.046217307448387146,-0.10372143238782883,0.01570645570755005,0.065
+study2a_slider,size_form,both: small minus large size difference,-0.01928308606147766,-0.08518722467124462,0.047093354165554054,0.27975
+study2a_slider,size_form,form: small minus large size difference,0.018740862607955933,-0.0913158065173775,0.12929598037153486,0.63575
+study2a_slider,colour_form,colour: small minus large size difference,-0.034128494560718536,-0.10460213385522366,0.03684055097401143,0.18475
+study2a_slider,colour_form,both: small minus large size difference,-0.02527688629925251,-0.09709119421895593,0.043656530883163236,0.23575
+study2a_slider,colour_form,form: small minus large size difference,0.047867536544799805,-0.04192517613992095,0.13919789936044258,0.8525
+study2a_slider,size_pairs,size sufficient: small minus large size difference,-0.04348919540643692,-0.08361426778137684,-0.0016164090484380713,0.01975
+study2a_slider,size_pairs,all displays: small minus large size difference,-0.004679085337556899,-0.03680087012859682,0.02898863170024318,0.399
+study2a_slider,size_pairs,size-sufficient advantage: small minus large size difference,-0.05783660555607639,-0.12156718710029964,0.0038005431881174513,0.033
+study2a_slider,colour_form,form-sufficient advantage: small minus large size difference,0.077062395401299,-0.02459657741710543,0.18059492888860404,0.9295
+study2b_slider,size_colour,size sufficient minus both necessary,0.07414830476045609,0.017745295353233815,0.12991168834269048,0.99425
+study2b_slider,size_colour,both necessary minus colour sufficient,0.14322537276893854,0.07360755729023367,0.21666470714844765,1.0
+study2b_slider,size_colour,colour sufficient minus size sufficient,-0.21843706397339702,-0.2854245124850422,-0.14933218546211716,0.0
+study2b_slider,size_colour,colour sufficient,0.05269837111700326,-0.005516237206757068,0.10715747813228518,0.962
+study2b_slider,size_form,size sufficient minus both necessary,0.07327934354543686,0.019505023397505282,0.12667250400409102,0.996
+study2b_slider,size_form,both necessary minus form sufficient,0.1232793228700757,0.05438115475699305,0.19333503716625275,0.99975
+study2b_slider,size_form,form sufficient minus size sufficient,-0.19690880458801985,-0.2666822236496955,-0.13014452578499913,0.0
+study2b_slider,size_form,form sufficient,0.08783431351184845,0.02894197872374207,0.14235821650363506,0.999
+study2b_slider,colour_form,colour sufficient minus both necessary,0.14220488024875522,0.08843658582773059,0.1966202811221592,1.0
+study2b_slider,colour_form,both necessary minus form sufficient,0.11071668704971671,0.05299524635775015,0.16866846900666135,0.99975
+study2b_slider,colour_form,form sufficient minus colour sufficient,-0.2532719634473324,-0.31846678666770456,-0.18951165131293238,0.0
+study2b_slider,colour_form,form sufficient,-0.08089741785079241,-0.1298017395660281,-0.03243205188773572,0.0005
+study2b_slider,size_colour,size: small minus large size difference,-0.08805742859840393,-0.15929907634854315,-0.012366013228893255,0.0095
+study2b_slider,size_colour,both: small minus large size difference,-0.07858048379421234,-0.16470593279227613,0.009004237502813395,0.039
+study2b_slider,size_colour,colour: small minus large size difference,-0.12747890315949917,-0.2428514441475272,-0.01256848562043159,0.01575
+study2b_slider,size_form,size: small minus large size difference,-0.05588218569755554,-0.12667683325707912,0.01979220658540726,0.07225
+study2b_slider,size_form,both: small minus large size difference,-0.07374252378940582,-0.15118059758096933,0.0019282620400190677,0.0285
+study2b_slider,size_form,form: small minus large size difference,-0.09120444767177105,-0.20299411633895942,0.023256346024572886,0.05375
+study2b_slider,colour_form,colour: small minus large size difference,-0.02528027445077896,-0.1095851382240653,0.060121838748455066,0.29325
+study2b_slider,colour_form,both: small minus large size difference,-0.06671400292543694,-0.13126054797321557,-0.00129101187922055,0.024
+study2b_slider,colour_form,form: small minus large size difference,-0.04376373440027237,-0.14015810341006726,0.05301913451694418,0.18
+study2b_slider,size_pairs,size sufficient: small minus large size difference,-0.07205771654844284,-0.122726278193295,-0.01711720544844862,0.00475
+study2b_slider,size_pairs,all displays: small minus large size difference,-0.08599155000410974,-0.12241162102824699,-0.04711510065632561,0.0
+study2b_slider,size_pairs,size-sufficient advantage: small minus large size difference,0.020702900364995003,-0.05017206745687872,0.09424455211265015,0.714
+study2b_slider,colour_form,form-sufficient advantage: small minus large size difference,0.0019368922803550959,-0.10901262381812557,0.1122370878001675,0.516
+production_size_first,size_colour,size sufficient minus both necessary,0.03106012196095731,-0.023505490715723745,0.08291721410316762,0.8755
+production_size_first,size_colour,both necessary minus colour sufficient,0.19156766107412088,0.0176038311065155,0.39190470332906746,0.9865
+production_size_first,size_colour,colour sufficient minus size sufficient,-0.2227875197751244,-0.42232682904957153,-0.053424157175007855,0.0015
+production_size_first,size_colour,colour sufficient,0.698805414943205,0.5052684428536094,0.863627366189676,1.0
+production_size_first,size_form,size sufficient minus both necessary,0.01669430882477735,-0.028276850516399884,0.06390991118167477,0.77325
+production_size_first,size_form,both necessary minus form sufficient,0.1854811145337899,0.026820087796330827,0.37322094235887093,0.9895
+production_size_first,size_form,form sufficient minus size sufficient,-0.20149001443042114,-0.3942333510183718,-0.04335871830789077,0.0035
+production_size_first,size_form,form sufficient,0.7339092359959317,0.5432978872254521,0.8854129041810008,1.0
+production_size_first,size_colour,size: small minus large size difference,-0.023411553262664864,-0.08524700105045593,0.04247800607504913,0.22825
+production_size_first,size_colour,both: small minus large size difference,-0.06273973698051555,-0.13762200963566512,0.010821460361086674,0.0435
+production_size_first,size_colour,colour: small minus large size difference,0.17137680003530847,-0.14546391505432016,0.5329804129414848,0.83825
+production_size_first,size_form,size: small minus large size difference,0.004089414223796606,-0.0524948998806477,0.06454139803146293,0.5665
+production_size_first,size_form,both: small minus large size difference,0.013627491339148423,-0.04203992041239982,0.07651540962663757,0.687
+production_size_first,size_form,form: small minus large size difference,0.28487520697281205,-0.01680109559758167,0.5945676428345801,0.97025
+production_size_first,size_pairs,size sufficient: small minus large size difference,-0.00975786062667372,-0.05042574164661664,0.03622852257023007,0.3345
+production_size_first,size_pairs,all displays: small minus large size difference,0.0656197587245902,-0.013007175421747754,0.1479919614795977,0.94875
+production_size_first,size_pairs,size-sufficient advantage: small minus large size difference,-0.11187713865669324,-0.23839120285384352,0.013769075114056726,0.038

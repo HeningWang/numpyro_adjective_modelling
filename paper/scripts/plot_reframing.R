@@ -11,7 +11,7 @@ source("scripts/csp_figure_style.R")
 measures <- c("Production: which adjectives", "Production: order",
               "Ratings: canonical preference", "Ratings: context gradient",
               "Ratings: R2")
-measure_labels <- c("Production: which\nadjectives", "Production:\norder",
+measure_labels <- c("Production:\nselection", "Production:\norder",
                     "Ratings: preference\nfor conventional order", "Ratings:\ncontext gradient", "Ratings:\nvariance explained")
 direction_levels <- c("A better", "no credible difference", "B better")
 direction_fill <- c("A better" = CSP_COLORS[["main_light"]],
@@ -26,7 +26,7 @@ architectures <- c("Global", "Intermediate", "Fully incremental")
 rows <- tribble(
   ~contrast, ~architecture, ~row,
   "Stable order term", "Intermediate",
-  "Conventionalised efficiency\nA: with stable order term\nB: without",
+  "Language-level efficiency\nA: with stable order term\nB: without",
   "Sequential context updating", "Intermediate",
   "Hierarchical composition\nA: sequential context updating\nB: context-fixed",
   "Informativeness", "Intermediate",
@@ -36,7 +36,7 @@ rows <- tribble(
   "Local competition (intermediate vs global)", "Context-fixed",
   "Incremental production\nA: intermediate speaker\nB: global speaker",
   "Complete-utterance evaluation (intermediate vs fully incremental)", "Context-fixed",
-  "Planning ahead\nA: intermediate speaker\nB: fully incremental speaker"
+  "Complete-utterance evaluation\nA: intermediate speaker\nB: incremental speaker"
 )
 
 contrasts <- read_csv("data/reframing_contrasts.csv", show_col_types = FALSE) %>%

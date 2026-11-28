@@ -1,0 +1,15 @@
+{
+  "source_commit": "f09b2de5047715fc25719786c06b2d1e64fdfe45",
+  "settings": {
+    "warmup": 1000,
+    "samples": 1000,
+    "chains": 4,
+    "target_accept": 0.9,
+    "max_tree_depth": 9
+  },
+  "data_hashes": {
+    "01-production-data-preprocessed.csv": "a68385d6b1fc96e6122aeb557b2c68adf6fa75bce6e51a9fd3e00aec8f420d0f",
+    "01-slider-data-preprocessed.csv": "798501b73f7798895d45e34ec049946f78825d3b3786c55163c2f8f814d242c7",
+    "01-slider-data-replication-preprocessed.csv": "73845e5905f9c58726392a1f69f9f7cf6ec9e809d24bcff3bc84fc05a159b34c"
+  }
+}

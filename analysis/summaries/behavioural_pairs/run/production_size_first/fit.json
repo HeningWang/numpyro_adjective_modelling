@@ -1,0 +1,21 @@
+{
+  "chains": 4,
+  "divergences": 0,
+  "draws_per_chain": 1000,
+  "fit_id": "production_size_first",
+  "likelihood": "bernoulli",
+  "max_rhat": 1.01,
+  "maximum_num_steps": 31,
+  "min_bfmi": 0.8863022307969336,
+  "min_ess_bulk": 1072.0,
+  "min_ess_tail": 936.0,
+  "n_chains": 4,
+  "n_items": 150,
+  "n_observations": 2650,
+  "n_participants": 110,
+  "samples": 1000,
+  "seed": 3406,
+  "target_accept": 0.9,
+  "tree_depth_hits": 0,
+  "warmup": 1000
+}

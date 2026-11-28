@@ -1,0 +1,7 @@
+chains,divergences,draws_per_chain,fit_id,likelihood,max_rhat,maximum_num_steps,min_bfmi,min_ess_bulk,min_ess_tail,n_chains,n_items,n_observations,n_participants,samples,seed,target_accept,tree_depth_hits,warmup
+4,0,1000,production_redundant,bernoulli,1.0,31,0.6127257162474499,778.0,1390.0,4,243,9100,113,1000,3401,0.9,0,1000
+4,0,1000,production_omission,bernoulli,1.01,31,0.6619692976592488,532.0,994.0,4,243,9100,113,1000,3402,0.9,0,1000
+4,0,1000,production_conventional,bernoulli,1.0,31,0.7748025009090157,937.0,1967.0,4,243,5560,113,1000,3403,0.9,0,1000
+4,0,1000,study2a_slider,gaussian,1.01,31,0.611265008639178,809.0,1546.0,4,0,10606,134,1000,3404,0.9,0,1000
+4,0,1000,study2b_slider,gaussian,1.0,367,0.6344829451902783,1393.0,1611.0,4,0,8379,104,1000,3405,0.9,0,1000
+4,0,1000,production_size_first,bernoulli,1.01,31,0.8863022307969336,1072.0,936.0,4,150,2650,110,1000,3406,0.9,0,1000
