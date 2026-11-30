@@ -32,8 +32,10 @@ def load_inputs(encoded: Path, recursive: bool, spec=None,
         sufficient_dim=d["sufficient_dim"], has_one_word_solution=d["has_one_word_solution"],
         is_sharp=d["sharpness_idx"], is_colour_sufficient=d["is_colour_sufficient"])
     if spec is None:
+        scene = ({"scene_variation": run.ms.scene_variation_for_encoded(encoded)}
+                 if run.ms.salience_mode() == "free" else {})
         kwargs["precomputed_features"] = run.ms.precompute_principled_discovery_features(
-            kwargs["states"], kwargs["is_sharp"], recursive=recursive)
+            kwargs["states"], kwargs["is_sharp"], recursive=recursive, **scene)
     else:
         kwargs["precomputed_features"] = tuned.precompute_tuned_features(
             kwargs["states"], kwargs["is_sharp"], recursive=recursive, spec=spec,

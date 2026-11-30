@@ -82,6 +82,7 @@ def encode(df: pd.DataFrame) -> tuple[dict, np.ndarray, pd.DataFrame]:
         enc = import_dataset(f.name)
     if len(enc["states_train"]) != len(unique):
         raise ValueError("Loader dropped displays")
+    enc["scene_variation"] = ms.scene_variation(unique)
     return enc, inverse.astype(int), unique
 
 
@@ -100,8 +101,11 @@ def tile_inputs(enc: dict, recursive: bool, n_virtual: int, form_semval: float =
                   is_sharp=rep(enc["sharpness_idx"]),
                   is_colour_sufficient=rep(enc["is_colour_sufficient"]))
     if spec is None:
+        scene = ({"scene_variation": rep(enc["scene_variation"])}
+                 if ms.salience_mode() == "free" else {})
         kwargs["precomputed_features"] = ms.precompute_principled_discovery_features(
-            kwargs["states"], kwargs["is_sharp"], recursive=recursive, form_semval=form_semval)
+            kwargs["states"], kwargs["is_sharp"], recursive=recursive, form_semval=form_semval,
+            **scene)
     else:
         kwargs["precomputed_features"] = tm.precompute_tuned_features(
             kwargs["states"], kwargs["is_sharp"], recursive=recursive, spec=spec,

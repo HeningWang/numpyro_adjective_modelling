@@ -16,7 +16,7 @@ import jax.numpy as jnp
 from jax import random
 import numpyro
 import numpyro.handlers as handlers
-from numpyro.infer import MCMC, NUTS, Predictive
+from numpyro.infer import MCMC, NUTS, Predictive, init_to_median
 from numpyro.infer.util import log_likelihood
 import arviz as az
 import modelSpecification as ms
@@ -120,6 +120,8 @@ def run(args):
     manifest["drop_order_term"] = args.drop_order_term
     manifest["drop_informativeness"] = args.drop_informativeness
     manifest["drop_prefix_salience"] = args.drop_prefix_salience
+    manifest["salience_mode"] = ms.salience_mode()
+    manifest["init_median"] = args.init_median
     if args.drop_condition_terms or utility_ablation:
         # Ablations may extend warmup for multimodal mixing; draws and depth stay fixed.
         manifest["artifact_role"] = ("ablation" if args.warmup in ABLATION_WARMUPS
@@ -146,12 +148,18 @@ def run(args):
         participant_idx=d["participant_idx"],n_participants=d["n_participants"],
         sufficient_dim=d["sufficient_dim"],has_one_word_solution=d["has_one_word_solution"],
         is_sharp=d["sharpness_idx"],is_colour_sufficient=d["is_colour_sufficient"])
+    scene={}
+    if ms.salience_mode()=="free":
+        if args.input is None:raise ValueError("ADJ_SALIENCE_MODE=free needs --input")
+        scene["scene_variation"]=ms.scene_variation_for_encoded(args.input)
     kwargs["precomputed_features"]=precompute(
         kwargs["states"],kwargs["is_sharp"],recursive="UPD" in args.model,
-        color_semval=colour,form_semval=form)
+        color_semval=colour,form_semval=form,**scene)
     jax.block_until_ready(kwargs["precomputed_features"])
     mark("precompute",t0)
-    kernel=NUTS(model,target_accept_prob=.9,max_tree_depth=args.max_tree_depth)
+    # Starting every chain at the prior medians avoids random starts in a degenerate region.
+    init=dict(init_strategy=init_to_median(num_samples=15)) if args.init_median else {}
+    kernel=NUTS(model,target_accept_prob=.9,max_tree_depth=args.max_tree_depth,**init)
     mcmc=MCMC(kernel,num_warmup=args.warmup,num_samples=args.samples,num_chains=4,
               chain_method="vectorized",progress_bar=False)
     _,key=random.split(random.PRNGKey(4711))
@@ -214,7 +222,8 @@ def run(args):
         drop_condition_terms=int(args.drop_condition_terms),
         terminal_utility=int(args.terminal_utility), drop_order_term=int(args.drop_order_term),
         drop_informativeness=int(args.drop_informativeness),
-        drop_prefix_salience=int(args.drop_prefix_salience))
+        drop_prefix_salience=int(args.drop_prefix_salience),
+        salience_mode=ms.salience_mode())
     t0=time.perf_counter();idata.to_netcdf(artifact);mark("serialization",t0)
     manifest.update(artifact_sha256=sha256(artifact),complete=True)
     mark("complete")
@@ -226,6 +235,7 @@ if __name__=="__main__":
     p.add_argument("--warmup",type=int,default=1000);p.add_argument("--samples",type=int,default=1000)
     p.add_argument("--batch",type=int,default=32)
     p.add_argument("--max-tree-depth",type=int,default=6)
+    p.add_argument("--init-median",action="store_true",help="Start chains at the prior medians")
     p.add_argument("--recovery",action="store_true")
     p.add_argument("--drop-condition-terms", action="store_true",
                    help="M5 ablation: fix both size-reliability condition terms at zero")

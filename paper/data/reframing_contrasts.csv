@@ -1,115 +1,115 @@
-contrast,architecture,model_a,model_b,measure,estimate,lower,upper,credible
-Stable order term,Global,G-HO__primary,G-HO__no_order,Production: total,3492.782295738792,3130.786061660407,3845.9854011630946,A better
-Stable order term,Global,G-HO__primary,G-HO__no_order,Production: which adjectives,668.1708134893712,467.4744062102452,869.3905903447366,A better
-Stable order term,Global,G-HO__primary,G-HO__no_order,Production: order,2824.6114822494214,2489.226423878955,3185.0095296637624,A better
-Stable order term,Global,G-HO__primary,G-HO__no_order,Ratings: canonical preference,-2.457981623359446,-2.959050351157763,-2.016505450665742,B better
-Stable order term,Global,G-HO__primary,G-HO__no_order,Ratings: context gradient,-0.2709498013633315,-0.47122109889271857,-0.07224462505020698,B better
-Stable order term,Global,G-HO__primary,G-HO__no_order,Ratings: R2,-0.3581275275894912,-0.39292718160538087,-0.3192603544323729,B better
-Salience,Global,G-HO__primary,G-HO__no_sal,Production: total,3043.4680333626748,2619.547451490176,3486.755436624583,A better
-Salience,Global,G-HO__primary,G-HO__no_sal,Production: which adjectives,2420.4483485262926,2069.395330955728,2786.885063763394,A better
-Salience,Global,G-HO__primary,G-HO__no_sal,Production: order,623.0196848363821,495.66715237391406,753.2323839288351,A better
-Salience,Global,G-HO__primary,G-HO__no_sal,Ratings: canonical preference,-1.6653062988024756,-1.9747133042351048,-1.3921871159561439,B better
-Salience,Global,G-HO__primary,G-HO__no_sal,Ratings: context gradient,-0.1433805299217049,-0.3106604444610396,0.017130188109414513,no credible difference
-Salience,Global,G-HO__primary,G-HO__no_sal,Ratings: R2,-0.06814900415860395,-0.08958305711967131,-0.048737714372207176,B better
-Informativeness,Global,G-HO__primary,G-HO__no_info,Production: total,1024.9999272637617,803.1605248334267,1263.3755579927363,A better
-Informativeness,Global,G-HO__primary,G-HO__no_info,Production: which adjectives,958.153814874581,736.1443296295558,1201.5890121501448,A better
-Informativeness,Global,G-HO__primary,G-HO__no_info,Production: order,66.84611238918099,27.06584439701448,105.62951908797733,A better
-Informativeness,Global,G-HO__primary,G-HO__no_info,Ratings: canonical preference,-0.39004516530770855,-0.9994020490189164,0.2133719927790743,no credible difference
-Informativeness,Global,G-HO__primary,G-HO__no_info,Ratings: context gradient,0.13653831511907505,-0.1248332794530893,0.4214107505577546,no credible difference
-Informativeness,Global,G-HO__primary,G-HO__no_info,Ratings: R2,0.014180016922327275,-0.030309071266071717,0.062371687931700635,no credible difference
-Sequential context updating,Global,G-UPD-HO__primary,G-HO__primary,Production: total,-35.614020343578574,-45.672335259790714,-25.984545276780064,B better
-Sequential context updating,Global,G-UPD-HO__primary,G-HO__primary,Production: which adjectives,-30.403663292068913,-39.948935836820965,-21.25741649296274,B better
-Sequential context updating,Global,G-UPD-HO__primary,G-HO__primary,Production: order,-5.210357051509678,-7.802164358890593,-2.7965909307963877,B better
-Sequential context updating,Global,G-UPD-HO__primary,G-HO__primary,Ratings: canonical preference,0.03245307203067872,-0.13334438542354596,0.20529112136847155,no credible difference
-Sequential context updating,Global,G-UPD-HO__primary,G-HO__primary,Ratings: context gradient,0.0019611992596260024,-0.059888669293335556,0.07303693679883048,no credible difference
-Sequential context updating,Global,G-UPD-HO__primary,G-HO__primary,Ratings: R2,0.001289256557327286,-0.008458254389353182,0.012476818997964512,no credible difference
-"Sequential context updating, no stable order term",Global,G-UPD-HO__no_order,G-HO__no_order,Production: total,1.4452902543268606,-2.6190153454380725,5.616355684168692,no credible difference
-"Sequential context updating, no stable order term",Global,G-UPD-HO__no_order,G-HO__no_order,Production: which adjectives,-7.443429386380458,-9.859230221393934,-5.329838907574172,B better
-"Sequential context updating, no stable order term",Global,G-UPD-HO__no_order,G-HO__no_order,Production: order,8.88871964070727,6.031251339767775,12.030722744496634,A better
-"Sequential context updating, no stable order term",Global,G-UPD-HO__no_order,G-HO__no_order,Ratings: canonical preference,0.00026924880397533236,-0.005311363801111935,0.005883295421887631,no credible difference
-"Sequential context updating, no stable order term",Global,G-UPD-HO__no_order,G-HO__no_order,Ratings: context gradient,0.0004647550096708779,-0.009331709722787088,0.010429514569988852,no credible difference
-"Sequential context updating, no stable order term",Global,G-UPD-HO__no_order,G-HO__no_order,Ratings: R2,-0.001228876058510385,-0.004166193308645902,0.00146171628811694,no credible difference
-Stable order term,Intermediate,K-HKO__primary,K-HKO__no_order,Production: total,3296.988862677349,2861.806813688749,3808.282394073201,A better
-Stable order term,Intermediate,K-HKO__primary,K-HKO__no_order,Production: which adjectives,1080.7232557770358,866.5613294805273,1310.8143288017188,A better
-Stable order term,Intermediate,K-HKO__primary,K-HKO__no_order,Production: order,2216.2656069003133,1885.656215905005,2600.669473921308,A better
-Stable order term,Intermediate,K-HKO__primary,K-HKO__no_order,Ratings: canonical preference,-3.0606800586218696,-3.6813568882011305,-2.4871958373713454,B better
-Stable order term,Intermediate,K-HKO__primary,K-HKO__no_order,Ratings: context gradient,0.9856085037551368,0.5249269417283288,1.4842999015423857,A better
-Stable order term,Intermediate,K-HKO__primary,K-HKO__no_order,Ratings: R2,0.35610144114446474,0.2562144775091799,0.44611560163623554,A better
-Salience,Intermediate,K-HKO__primary,K-HKO__no_sal,Production: total,3985.2755066890018,3453.991659624773,4574.1511684330335,A better
-Salience,Intermediate,K-HKO__primary,K-HKO__no_sal,Production: which adjectives,2737.507547835467,2357.8508156717485,3140.213563101561,A better
-Salience,Intermediate,K-HKO__primary,K-HKO__no_sal,Production: order,1247.7679588535343,1027.489248911846,1493.4625257425982,A better
-Salience,Intermediate,K-HKO__primary,K-HKO__no_sal,Ratings: canonical preference,-1.9619898048920623,-2.335208454014614,-1.583777706296723,B better
-Salience,Intermediate,K-HKO__primary,K-HKO__no_sal,Ratings: context gradient,0.6480027327438959,0.12547229530909862,0.9412752406899959,A better
-Salience,Intermediate,K-HKO__primary,K-HKO__no_sal,Ratings: R2,0.13729505533640815,0.05346387860338705,0.21088130757180726,A better
-Informativeness,Intermediate,K-HKO__primary,K-HKO__no_info,Production: total,770.206820955755,550.3228565241812,1001.2858495478125,A better
-Informativeness,Intermediate,K-HKO__primary,K-HKO__no_info,Production: which adjectives,813.0830041846394,602.6889283410878,1034.297013634889,A better
-Informativeness,Intermediate,K-HKO__primary,K-HKO__no_info,Production: order,-42.87618322888458,-70.93152166822688,-14.484970492677235,B better
-Informativeness,Intermediate,K-HKO__primary,K-HKO__no_info,Ratings: canonical preference,-0.15466925830424755,-0.9662836928789056,0.5978046037202824,no credible difference
-Informativeness,Intermediate,K-HKO__primary,K-HKO__no_info,Ratings: context gradient,-0.10269881355795317,-0.6066767624027556,0.29280817501995365,no credible difference
-Informativeness,Intermediate,K-HKO__primary,K-HKO__no_info,Ratings: R2,0.021755685052620634,-0.07481082443996158,0.11830495556745742,no credible difference
-Sequential context updating,Intermediate,K-UPD-HKO__primary,K-HKO__primary,Production: total,-29.10904777559139,-39.73922223115412,-19.23605862087045,B better
-Sequential context updating,Intermediate,K-UPD-HKO__primary,K-HKO__primary,Production: which adjectives,-30.357220941834903,-40.28314794190503,-20.928352452793025,B better
-Sequential context updating,Intermediate,K-UPD-HKO__primary,K-HKO__primary,Production: order,1.2481731662435205,-0.4559557760421753,2.9395154879050813,no credible difference
-Sequential context updating,Intermediate,K-UPD-HKO__primary,K-HKO__primary,Ratings: canonical preference,0.023513013307030293,-0.08794144043983414,0.12609037381343172,no credible difference
-Sequential context updating,Intermediate,K-UPD-HKO__primary,K-HKO__primary,Ratings: context gradient,0.0051921368209035795,-0.07793552321829929,0.09032579551288554,no credible difference
-Sequential context updating,Intermediate,K-UPD-HKO__primary,K-HKO__primary,Ratings: R2,-0.0001782761148653883,-0.015999046049644423,0.01652033435623055,no credible difference
-"Sequential context updating, no stable order term",Intermediate,K-UPD-HKO__no_order,K-HKO__no_order,Production: total,-16.25088086646758,-42.22966002266178,24.465609829660913,no credible difference
-"Sequential context updating, no stable order term",Intermediate,K-UPD-HKO__no_order,K-HKO__no_order,Production: which adjectives,-8.485726021754697,-22.75529489548443,13.064857795949592,no credible difference
-"Sequential context updating, no stable order term",Intermediate,K-UPD-HKO__no_order,K-HKO__no_order,Production: order,-7.7651548447128915,-21.55920839961393,12.292659149785633,no credible difference
-"Sequential context updating, no stable order term",Intermediate,K-UPD-HKO__no_order,K-HKO__no_order,Ratings: canonical preference,0.003433357424021998,-0.06766507159288976,0.06810749042275308,no credible difference
-"Sequential context updating, no stable order term",Intermediate,K-UPD-HKO__no_order,K-HKO__no_order,Ratings: context gradient,-0.001432071952497977,-0.15753430352810827,0.16212109598188454,no credible difference
-"Sequential context updating, no stable order term",Intermediate,K-UPD-HKO__no_order,K-HKO__no_order,Ratings: R2,0.005030624117474771,-0.006420518789523155,0.015695502848792696,no credible difference
-Stable order term,Fully incremental,I-HO__primary,I-HO__no_order,Production: total,2931.2812214273163,2497.6418859447604,3409.8457584360426,A better
-Stable order term,Fully incremental,I-HO__primary,I-HO__no_order,Production: which adjectives,769.5721164995675,601.672936225399,939.2714625593071,A better
-Stable order term,Fully incremental,I-HO__primary,I-HO__no_order,Production: order,2161.709104927749,1831.8489169456357,2523.8480890725477,A better
-Stable order term,Fully incremental,I-HO__primary,I-HO__no_order,Ratings: canonical preference,-2.7856984275616354,-3.3005487734088947,-2.343633352629094,B better
-Stable order term,Fully incremental,I-HO__primary,I-HO__no_order,Ratings: context gradient,1.2474906174529117,0.888238297766784,1.6632411801228255,A better
-Stable order term,Fully incremental,I-HO__primary,I-HO__no_order,Ratings: R2,0.3905492064837573,0.3498043919626633,0.4221593178741689,A better
-Salience,Fully incremental,I-HO__primary,I-HO__no_sal,Production: total,3301.974764693933,2771.4677741975265,3823.988053055409,A better
-Salience,Fully incremental,I-HO__primary,I-HO__no_sal,Production: which adjectives,2463.1243173430203,2158.138131476132,2785.3944654787742,A better
-Salience,Fully incremental,I-HO__primary,I-HO__no_sal,Production: order,838.850447350913,437.2443477585243,1142.2736739438433,A better
-Salience,Fully incremental,I-HO__primary,I-HO__no_sal,Ratings: canonical preference,-1.7305884213415978,-2.008004016899604,-1.4634306256709277,B better
-Salience,Fully incremental,I-HO__primary,I-HO__no_sal,Ratings: context gradient,0.15739442797055883,-0.1882068517385774,0.5177261851653596,no credible difference
-Salience,Fully incremental,I-HO__primary,I-HO__no_sal,Ratings: R2,0.0954202130926705,0.02696004929326009,0.1478038019796897,A better
-Informativeness,Fully incremental,I-HO__primary,I-HO__no_info,Production: total,88.36066360977284,40.880722433355615,139.07766282350653,A better
-Informativeness,Fully incremental,I-HO__primary,I-HO__no_info,Production: which adjectives,100.11346978975409,55.46757301924683,146.25000829808798,A better
-Informativeness,Fully incremental,I-HO__primary,I-HO__no_info,Production: order,-11.752806179981263,-26.025627101271965,5.092429533352195,no credible difference
-Informativeness,Fully incremental,I-HO__primary,I-HO__no_info,Ratings: canonical preference,0.2358690171581552,-0.41935165307177663,0.87035044348762,no credible difference
-Informativeness,Fully incremental,I-HO__primary,I-HO__no_info,Ratings: context gradient,-0.14561591999578818,-0.5044916245681651,0.18868185859609105,no credible difference
-Informativeness,Fully incremental,I-HO__primary,I-HO__no_info,Ratings: R2,0.02441005931093829,-0.01968826563436382,0.07122583739923583,no credible difference
-Sequential context updating,Fully incremental,I-UPD-HO__primary,I-HO__primary,Production: total,-2.119306015147132,-4.846430234248455,-0.01461583951628072,B better
-Sequential context updating,Fully incremental,I-UPD-HO__primary,I-HO__primary,Production: which adjectives,-3.3983201340068505,-6.334458142803719,-1.1549667740039185,B better
-Sequential context updating,Fully incremental,I-UPD-HO__primary,I-HO__primary,Production: order,1.2790141188597168,0.5890098779860404,2.1046307490633285,A better
-Sequential context updating,Fully incremental,I-UPD-HO__primary,I-HO__primary,Ratings: canonical preference,-0.004507308949849122,-0.08677297406457915,0.06773487644768202,no credible difference
-Sequential context updating,Fully incremental,I-UPD-HO__primary,I-HO__primary,Ratings: context gradient,0.005513334833221842,-0.04958584072323369,0.05612561914124676,no credible difference
-Sequential context updating,Fully incremental,I-UPD-HO__primary,I-HO__primary,Ratings: R2,-0.002509188652774841,-0.012282006318133152,0.005846040976190731,no credible difference
-"Sequential context updating, no stable order term",Fully incremental,I-UPD-HO__no_order,I-HO__no_order,Production: total,-30.176860796267185,-47.284597200399624,-15.957481966062396,B better
-"Sequential context updating, no stable order term",Fully incremental,I-UPD-HO__no_order,I-HO__no_order,Production: which adjectives,-7.238168077878441,-13.487624771971536,-2.0694983375368325,B better
-"Sequential context updating, no stable order term",Fully incremental,I-UPD-HO__no_order,I-HO__no_order,Production: order,-22.93869271838872,-35.165603196137816,-13.028995176513684,B better
-"Sequential context updating, no stable order term",Fully incremental,I-UPD-HO__no_order,I-HO__no_order,Ratings: canonical preference,0.00011852393300165615,-0.038779291501647856,0.039534142993441726,no credible difference
-"Sequential context updating, no stable order term",Fully incremental,I-UPD-HO__no_order,I-HO__no_order,Ratings: context gradient,0.039538095056423105,-0.052956849561665985,0.13968784383897032,no credible difference
-"Sequential context updating, no stable order term",Fully incremental,I-UPD-HO__no_order,I-HO__no_order,Ratings: R2,0.010913613337780476,0.0032391288741516785,0.018863772972432538,A better
-Local competition (intermediate vs global),Context-fixed,K-HKO__primary,G-HO__primary,Production: total,937.5890628981056,728.4989625455925,1182.9822273882971,A better
-Local competition (intermediate vs global),Context-fixed,K-HKO__primary,G-HO__primary,Production: which adjectives,308.3870126742107,210.93647482241718,424.4598479016552,A better
-Local competition (intermediate vs global),Context-fixed,K-HKO__primary,G-HO__primary,Production: order,629.2020502238952,491.65582810326237,796.2537703147473,A better
-Local competition (intermediate vs global),Context-fixed,K-HKO__primary,G-HO__primary,Ratings: canonical preference,-0.2992582108108408,-1.0483491413636656,0.42715657133155394,no credible difference
-Local competition (intermediate vs global),Context-fixed,K-HKO__primary,G-HO__primary,Ratings: context gradient,0.7983020826206516,0.3050040276412301,1.1503298315663824,A better
-Local competition (intermediate vs global),Context-fixed,K-HKO__primary,G-HO__primary,Ratings: R2,0.2082395679651719,0.11168529955135728,0.3036327303616519,A better
-Local competition (intermediate vs global),Updating,K-UPD-HKO__primary,G-UPD-HO__primary,Production: total,944.0940354660928,735.86427062461,1188.6181344618878,A better
-Local competition (intermediate vs global),Updating,K-UPD-HKO__primary,G-UPD-HO__primary,Production: which adjectives,308.43345502444475,211.26404261438827,423.3008069663092,A better
-Local competition (intermediate vs global),Updating,K-UPD-HKO__primary,G-UPD-HO__primary,Production: order,635.6605804416483,497.464044979296,803.0421850599666,A better
-Local competition (intermediate vs global),Updating,K-UPD-HKO__primary,G-UPD-HO__primary,Ratings: canonical preference,-0.3081982695344892,-1.0328236826162618,0.4122078889993691,no credible difference
-Local competition (intermediate vs global),Updating,K-UPD-HKO__primary,G-UPD-HO__primary,Ratings: context gradient,0.8015330201819293,0.3286067336569033,1.149630712056784,A better
-Local competition (intermediate vs global),Updating,K-UPD-HKO__primary,G-UPD-HO__primary,Ratings: R2,0.20677203529297924,0.11381026526985198,0.2973922200954756,A better
-Complete-utterance evaluation (intermediate vs fully incremental),Context-fixed,K-HKO__primary,I-HO__primary,Production: total,1084.5199483522006,752.8886866905173,1529.521727501467,A better
-Complete-utterance evaluation (intermediate vs fully incremental),Context-fixed,K-HKO__primary,I-HO__primary,Production: which adjectives,753.0412270863628,532.765771653865,990.1245591906624,A better
-Complete-utterance evaluation (intermediate vs fully incremental),Context-fixed,K-HKO__primary,I-HO__primary,Production: order,331.47872126583786,150.56998615723808,640.1869699330075,A better
-Complete-utterance evaluation (intermediate vs fully incremental),Context-fixed,K-HKO__primary,I-HO__primary,Ratings: canonical preference,-0.36652885867427754,-1.0900643215640982,0.35742070297701994,no credible difference
-Complete-utterance evaluation (intermediate vs fully incremental),Context-fixed,K-HKO__primary,I-HO__primary,Ratings: context gradient,0.2906228454540026,-0.2408340983930795,0.6772513346922397,no credible difference
-Complete-utterance evaluation (intermediate vs fully incremental),Context-fixed,K-HKO__primary,I-HO__primary,Ratings: R2,-0.045913976229630296,-0.134361246295095,0.04910989133390716,no credible difference
-Complete-utterance evaluation (intermediate vs fully incremental),Updating,K-UPD-HKO__primary,I-UPD-HO__primary,Production: total,1057.5302065917563,731.0895006350963,1498.8536381925514,A better
-Complete-utterance evaluation (intermediate vs fully incremental),Updating,K-UPD-HKO__primary,I-UPD-HO__primary,Production: which adjectives,726.0823262785348,512.3681338247378,957.12388191099,A better
-Complete-utterance evaluation (intermediate vs fully incremental),Updating,K-UPD-HKO__primary,I-UPD-HO__primary,Production: order,331.4478803132217,150.6943234577392,639.450482839449,A better
-Complete-utterance evaluation (intermediate vs fully incremental),Updating,K-UPD-HKO__primary,I-UPD-HO__primary,Ratings: canonical preference,-0.33850853641739814,-1.0373448370119835,0.3971574950016952,no credible difference
-Complete-utterance evaluation (intermediate vs fully incremental),Updating,K-UPD-HKO__primary,I-UPD-HO__primary,Ratings: context gradient,0.2903016474416843,-0.22289866615044146,0.6644234978735587,no credible difference
-Complete-utterance evaluation (intermediate vs fully incremental),Updating,K-UPD-HKO__primary,I-UPD-HO__primary,Ratings: R2,-0.04358306369172084,-0.13062055019652993,0.04544581450330836,no credible difference
+contrast,architecture,model_a,model_b,measure,estimate,lower,upper,probability_positive,credible
+Stable order term,Global,G-HO__primary,G-HO__no_order,Production: total,3388.5690569034145,3101.520062052012,3667.957153146462,1.0,A better
+Stable order term,Global,G-HO__primary,G-HO__no_order,Production: which adjectives,525.3269345266766,375.141929869826,680.4708611492888,1.0,A better
+Stable order term,Global,G-HO__primary,G-HO__no_order,Production: order,2863.2421223767374,2580.36546662281,3159.174693616673,1.0,A better
+Stable order term,Global,G-HO__primary,G-HO__no_order,Ratings: canonical preference,0.2499357470444625,0.18164548034903058,0.3125816723374928,1.0,A better
+Stable order term,Global,G-HO__primary,G-HO__no_order,Ratings: context gradient,-1.7239773164438694,-1.8443928981543443,-1.6022150359634195,0.0,B better
+Stable order term,Global,G-HO__primary,G-HO__no_order,Ratings: R2,-0.31479578046583606,-0.34503236871296966,-0.2823515773665716,0.0,B better
+Salience,Global,G-HO__primary,G-HO__no_sal,Production: total,2228.5390478961745,1880.0386013764996,2601.9445647477014,1.0,A better
+Salience,Global,G-HO__primary,G-HO__no_sal,Production: which adjectives,1589.123371554074,1291.6562779223605,1913.1542924740606,1.0,A better
+Salience,Global,G-HO__primary,G-HO__no_sal,Production: order,639.4156763421004,534.1964065929568,743.4533140992663,1.0,A better
+Salience,Global,G-HO__primary,G-HO__no_sal,Ratings: canonical preference,-0.004856091183900534,-0.00790940835383614,-0.002065420398688911,0.002,B better
+Salience,Global,G-HO__primary,G-HO__no_sal,Ratings: context gradient,-0.07843491956587384,-0.12664461731357982,-0.03309702237827326,0.007,B better
+Salience,Global,G-HO__primary,G-HO__no_sal,Ratings: R2,-0.03002024357240432,-0.04590254779000989,-0.015539355632492962,0.0,B better
+Informativeness,Global,G-HO__primary,G-HO__no_info,Production: total,1226.7544454820113,1021.3725409913156,1440.5773539190955,1.0,A better
+Informativeness,Global,G-HO__primary,G-HO__no_info,Production: which adjectives,1073.2439476539917,868.8270432447179,1290.3647367588003,1.0,A better
+Informativeness,Global,G-HO__primary,G-HO__no_info,Production: order,153.51049782801928,112.76007319118219,192.67368348533495,1.0,A better
+Informativeness,Global,G-HO__primary,G-HO__no_info,Ratings: canonical preference,-0.005312747403306035,-0.009376921734939671,-0.0015132991156393328,0.008,B better
+Informativeness,Global,G-HO__primary,G-HO__no_info,Ratings: context gradient,0.09353897632105665,-0.0075271625329916955,0.20248994114145463,0.932,no credible difference
+Informativeness,Global,G-HO__primary,G-HO__no_info,Ratings: R2,0.027518149797380095,-0.00627801397432755,0.06242155430393171,0.898,no credible difference
+Sequential context updating,Global,G-UPD-HO__primary,G-HO__primary,Production: total,-20.85961520115308,-27.408897615090776,-14.511256264922649,0.0,B better
+Sequential context updating,Global,G-UPD-HO__primary,G-HO__primary,Production: which adjectives,-17.025372609058792,-23.450726557789874,-10.716186606387001,0.0,B better
+Sequential context updating,Global,G-UPD-HO__primary,G-HO__primary,Production: order,-3.8342425920942547,-5.852451046383139,-2.1275618154510707,5e-05,B better
+Sequential context updating,Global,G-UPD-HO__primary,G-HO__primary,Ratings: canonical preference,-0.0017846591176569433,-0.0033627720800948444,-0.0005305896320088824,0.014,B better
+Sequential context updating,Global,G-UPD-HO__primary,G-HO__primary,Ratings: context gradient,-0.0004934406979148211,-0.023810286006528406,0.02143380940516466,0.521,no credible difference
+Sequential context updating,Global,G-UPD-HO__primary,G-HO__primary,Ratings: R2,-0.0003670452045805054,-0.007758667868482456,0.006827175525149965,0.476,no credible difference
+"Sequential context updating, no stable order term",Global,G-UPD-HO__no_order,G-HO__no_order,Production: total,5.636751560939951,2.3943651857203556,9.125418775942757,0.9986,A better
+"Sequential context updating, no stable order term",Global,G-UPD-HO__no_order,G-HO__no_order,Production: which adjectives,-4.696202013881188,-6.407757255582221,-2.995020999727713,0.0,B better
+"Sequential context updating, no stable order term",Global,G-UPD-HO__no_order,G-HO__no_order,Production: order,10.332953574821131,7.908096012738542,12.916570834132594,1.0,A better
+"Sequential context updating, no stable order term",Global,G-UPD-HO__no_order,G-HO__no_order,Ratings: canonical preference,-0.0012727286568007738,-0.010070332963345573,0.006948448426659192,0.366,no credible difference
+"Sequential context updating, no stable order term",Global,G-UPD-HO__no_order,G-HO__no_order,Ratings: context gradient,-0.0007569017345640701,-0.009555046024179347,0.009329070195511024,0.421,no credible difference
+"Sequential context updating, no stable order term",Global,G-UPD-HO__no_order,G-HO__no_order,Ratings: R2,-0.0006332607324723762,-0.003027560808857393,0.0021439559417202746,0.227,no credible difference
+Stable order term,Intermediate,K-HKO__primary,K-HKO__no_order,Production: total,3082.7971807404024,2654.4683899299807,3617.9763236039803,1.0,A better
+Stable order term,Intermediate,K-HKO__primary,K-HKO__no_order,Production: which adjectives,845.3916631560428,691.5949527744523,1019.0974396371205,1.0,A better
+Stable order term,Intermediate,K-HKO__primary,K-HKO__no_order,Production: order,2237.4055175843605,1899.3294862965327,2651.6717502102665,1.0,A better
+Stable order term,Intermediate,K-HKO__primary,K-HKO__no_order,Ratings: canonical preference,0.40728999859576015,0.22927110658019773,0.5609232667749678,1.0,A better
+Stable order term,Intermediate,K-HKO__primary,K-HKO__no_order,Ratings: context gradient,-0.4109813092407552,-0.7956424911387813,-0.008136587374112873,0.045,B better
+Stable order term,Intermediate,K-HKO__primary,K-HKO__no_order,Ratings: R2,0.2838336251258048,0.22537863294391625,0.33657548784120017,1.0,A better
+Salience,Intermediate,K-HKO__primary,K-HKO__no_sal,Production: total,3222.658438934484,2756.2548281206773,3730.26316983634,1.0,A better
+Salience,Intermediate,K-HKO__primary,K-HKO__no_sal,Production: which adjectives,1902.4193973093859,1568.1676353600874,2263.0981547806023,1.0,A better
+Salience,Intermediate,K-HKO__primary,K-HKO__no_sal,Production: order,1320.2390416250978,1111.7620440616413,1548.3231298234052,1.0,A better
+Salience,Intermediate,K-HKO__primary,K-HKO__no_sal,Ratings: canonical preference,-0.1655844799940204,-0.33320614921546965,-0.03353588445430692,0.0,B better
+Salience,Intermediate,K-HKO__primary,K-HKO__no_sal,Ratings: context gradient,0.15041899641754025,-0.02419900364094393,0.365318674279311,0.908,no credible difference
+Salience,Intermediate,K-HKO__primary,K-HKO__no_sal,Ratings: R2,-0.03590512039519678,-0.09035033709641534,0.012870830058942117,0.101,no credible difference
+Informativeness,Intermediate,K-HKO__primary,K-HKO__no_info,Production: total,1240.1334416428087,1005.4484145257046,1490.1888032350032,1.0,A better
+Informativeness,Intermediate,K-HKO__primary,K-HKO__no_info,Production: which adjectives,1233.064579499346,1013.6669066167458,1463.4137348065665,1.0,A better
+Informativeness,Intermediate,K-HKO__primary,K-HKO__no_info,Production: order,7.068862143462445,-36.20957748952475,53.59112889020493,0.60225,no credible difference
+Informativeness,Intermediate,K-HKO__primary,K-HKO__no_info,Ratings: canonical preference,-0.07302013452978268,-0.26381600175378866,0.10182014958542693,0.27,no credible difference
+Informativeness,Intermediate,K-HKO__primary,K-HKO__no_info,Ratings: context gradient,0.3498692435371574,0.12352263942221492,0.6406837411896484,0.998,A better
+Informativeness,Intermediate,K-HKO__primary,K-HKO__no_info,Ratings: R2,0.08073556206037928,0.0076368046865734306,0.15088865057248171,0.973,A better
+Sequential context updating,Intermediate,K-UPD-HKO__primary,K-HKO__primary,Production: total,-21.59810184778243,-32.20683284446767,-11.94802614096464,0.0001,B better
+Sequential context updating,Intermediate,K-UPD-HKO__primary,K-HKO__primary,Production: which adjectives,-21.287659474826715,-32.176031982180355,-11.585230732173253,5e-05,B better
+Sequential context updating,Intermediate,K-UPD-HKO__primary,K-HKO__primary,Production: order,-0.31044237295571375,-2.907891848664122,2.2028106952955575,0.41235,no credible difference
+Sequential context updating,Intermediate,K-UPD-HKO__primary,K-HKO__primary,Ratings: canonical preference,0.0011490213415831394,-0.03611620290567155,0.04454884592119432,0.473,no credible difference
+Sequential context updating,Intermediate,K-UPD-HKO__primary,K-HKO__primary,Ratings: context gradient,-0.00933170027435798,-0.07841684094976978,0.05742724067463193,0.373,no credible difference
+Sequential context updating,Intermediate,K-UPD-HKO__primary,K-HKO__primary,Ratings: R2,-0.0033576072020693017,-0.02085418377173058,0.014164269644703058,0.324,no credible difference
+"Sequential context updating, no stable order term",Intermediate,K-UPD-HKO__no_order,K-HKO__no_order,Production: total,-47.20213864404143,-90.44012005392294,-11.92592347138214,0.01315,B better
+"Sequential context updating, no stable order term",Intermediate,K-UPD-HKO__no_order,K-HKO__no_order,Production: which adjectives,-37.10722772169125,-73.08677455310196,-10.300302872061541,0.00415,B better
+"Sequential context updating, no stable order term",Intermediate,K-UPD-HKO__no_order,K-HKO__no_order,Production: order,-10.094910922350149,-32.76795271501029,21.489586602581447,0.2317,no credible difference
+"Sequential context updating, no stable order term",Intermediate,K-UPD-HKO__no_order,K-HKO__no_order,Ratings: canonical preference,0.08071204653103584,0.042951717953196814,0.12629669293922227,1.0,A better
+"Sequential context updating, no stable order term",Intermediate,K-UPD-HKO__no_order,K-HKO__no_order,Ratings: context gradient,-0.23200051903361518,-0.40333055529380374,-0.10317637516819843,0.005,B better
+"Sequential context updating, no stable order term",Intermediate,K-UPD-HKO__no_order,K-HKO__no_order,Ratings: R2,0.008851245612943188,-0.0026241996132798312,0.021986257034324802,0.87,no credible difference
+Stable order term,Fully incremental,I-HO__primary,I-HO__no_order,Production: total,2480.034205600068,2164.035848849804,2827.86612321911,1.0,A better
+Stable order term,Fully incremental,I-HO__primary,I-HO__no_order,Production: which adjectives,493.7629369926033,378.80814175072635,618.8734040310586,1.0,A better
+Stable order term,Fully incremental,I-HO__primary,I-HO__no_order,Production: order,1986.271268607465,1737.8250167608342,2253.581678349637,1.0,A better
+Stable order term,Fully incremental,I-HO__primary,I-HO__no_order,Ratings: canonical preference,0.2709944459031252,0.1670158573089256,0.3769160324643765,1.0,A better
+Stable order term,Fully incremental,I-HO__primary,I-HO__no_order,Ratings: context gradient,-0.5085463390347363,-0.8123443129507332,-0.25129295113206684,0.0,B better
+Stable order term,Fully incremental,I-HO__primary,I-HO__no_order,Ratings: R2,0.226691182811473,0.17548667268387036,0.27313861887719915,1.0,A better
+Salience,Fully incremental,I-HO__primary,I-HO__no_sal,Production: total,2575.3974328488075,2137.7042066621807,3013.945945135327,1.0,A better
+Salience,Fully incremental,I-HO__primary,I-HO__no_sal,Production: which adjectives,1697.7921052656154,1436.4638992768666,1977.7208448583203,1.0,A better
+Salience,Fully incremental,I-HO__primary,I-HO__no_sal,Production: order,877.6053275831925,565.3801861776062,1142.0096098036665,0.99995,A better
+Salience,Fully incremental,I-HO__primary,I-HO__no_sal,Ratings: canonical preference,-0.3064113376542303,-0.3800652232632064,-0.22702295698260375,0.0,B better
+Salience,Fully incremental,I-HO__primary,I-HO__no_sal,Ratings: context gradient,-0.22772957363480298,-0.3591757925477872,-0.10879010503703239,0.001,B better
+Salience,Fully incremental,I-HO__primary,I-HO__no_sal,Ratings: R2,-0.18072807590514067,-0.23599821428271728,-0.13004524228135658,0.0,B better
+Informativeness,Fully incremental,I-HO__primary,I-HO__no_info,Production: total,510.99176167117446,410.9242689309348,608.5900130536005,1.0,A better
+Informativeness,Fully incremental,I-HO__primary,I-HO__no_info,Production: which adjectives,545.9633811144919,458.5450940986433,631.5276119129035,1.0,A better
+Informativeness,Fully incremental,I-HO__primary,I-HO__no_info,Production: order,-34.971619443317586,-63.746658715483214,-6.1432125354649765,0.024,B better
+Informativeness,Fully incremental,I-HO__primary,I-HO__no_info,Ratings: canonical preference,-0.1986798576717617,-0.3291502900158555,-0.08227739654131613,0.001,B better
+Informativeness,Fully incremental,I-HO__primary,I-HO__no_info,Ratings: context gradient,0.2790639320821434,0.07948959750385909,0.5106935532051363,0.997,A better
+Informativeness,Fully incremental,I-HO__primary,I-HO__no_info,Ratings: R2,0.0226197976138906,-0.030832987544006818,0.07740915406510812,0.735,no credible difference
+Sequential context updating,Fully incremental,I-UPD-HO__primary,I-HO__primary,Production: total,2.362042108502786,-3.112149290674091,7.229585332259619,0.7873,no credible difference
+Sequential context updating,Fully incremental,I-UPD-HO__primary,I-HO__primary,Production: which adjectives,0.19424012997774745,-5.71063372371725,5.381788204656397,0.55385,no credible difference
+Sequential context updating,Fully incremental,I-UPD-HO__primary,I-HO__primary,Production: order,2.1678019785250546,0.6713634865814686,3.7587618947471055,0.9896,A better
+Sequential context updating,Fully incremental,I-UPD-HO__primary,I-HO__primary,Ratings: canonical preference,0.000681200133104443,-0.013320049331106018,0.017355110138463803,0.525,no credible difference
+Sequential context updating,Fully incremental,I-UPD-HO__primary,I-HO__primary,Ratings: context gradient,-0.004178895601454574,-0.038174356670374394,0.028962396348388417,0.407,no credible difference
+Sequential context updating,Fully incremental,I-UPD-HO__primary,I-HO__primary,Ratings: R2,-0.00356473097973303,-0.01529448673678083,0.007600386729680688,0.202,no credible difference
+"Sequential context updating, no stable order term",Fully incremental,I-UPD-HO__no_order,I-HO__no_order,Production: total,-22.518297518994412,-38.29129227761096,-8.464582466161557,0.00205,B better
+"Sequential context updating, no stable order term",Fully incremental,I-UPD-HO__no_order,I-HO__no_order,Production: which adjectives,0.8528103727533966,-5.375081681834104,6.44254096557124,0.61615,no credible difference
+"Sequential context updating, no stable order term",Fully incremental,I-UPD-HO__no_order,I-HO__no_order,Production: order,-23.37110789174786,-34.36884202413802,-13.67132556911548,0.0,B better
+"Sequential context updating, no stable order term",Fully incremental,I-UPD-HO__no_order,I-HO__no_order,Ratings: canonical preference,0.09043301627305288,0.07437375662974006,0.10846804110350296,1.0,A better
+"Sequential context updating, no stable order term",Fully incremental,I-UPD-HO__no_order,I-HO__no_order,Ratings: context gradient,-0.2567115528175672,-0.35659994003068113,-0.16433272373156452,0.0,B better
+"Sequential context updating, no stable order term",Fully incremental,I-UPD-HO__no_order,I-HO__no_order,Ratings: R2,0.011144061023043592,0.0030562741487252646,0.020412681872735674,0.993,A better
+Local competition (intermediate vs global),Context-fixed,K-HKO__primary,G-HO__primary,Production: total,989.1386033630503,790.0921182499665,1210.866272617525,1.0,A better
+Local competition (intermediate vs global),Context-fixed,K-HKO__primary,G-HO__primary,Production: which adjectives,304.2392701410883,225.23877450476752,385.6159229069639,1.0,A better
+Local competition (intermediate vs global),Context-fixed,K-HKO__primary,G-HO__primary,Production: order,684.899333221962,535.846761393444,861.2771949607969,1.0,A better
+Local competition (intermediate vs global),Context-fixed,K-HKO__primary,G-HO__primary,Ratings: canonical preference,-0.16078460985297655,-0.32548956561146464,-0.029227331946160503,0.0,B better
+Local competition (intermediate vs global),Context-fixed,K-HKO__primary,G-HO__primary,Ratings: context gradient,0.2379678193840838,0.0007146580870863409,0.5288675901339731,0.951,A better
+Local competition (intermediate vs global),Context-fixed,K-HKO__primary,G-HO__primary,Ratings: R2,-0.0030684522110208745,-0.06242236978395739,0.055227721663674054,0.475,no credible difference
+Local competition (intermediate vs global),Updating,K-UPD-HKO__primary,G-UPD-HO__primary,Production: total,988.4001167164208,789.8593051679458,1208.8542284267573,1.0,A better
+Local competition (intermediate vs global),Updating,K-UPD-HKO__primary,G-UPD-HO__primary,Production: which adjectives,299.9769832753204,220.8589411929942,381.119463837662,1.0,A better
+Local competition (intermediate vs global),Updating,K-UPD-HKO__primary,G-UPD-HO__primary,Production: order,688.4231334411006,539.779385983372,864.2637379161333,1.0,A better
+Local competition (intermediate vs global),Updating,K-UPD-HKO__primary,G-UPD-HO__primary,Ratings: canonical preference,-0.15785092939373646,-0.3151847577854782,-0.03382681384140985,0.0,B better
+Local competition (intermediate vs global),Updating,K-UPD-HKO__primary,G-UPD-HO__primary,Ratings: context gradient,0.22912955980764058,0.001084044989662841,0.5114202861261524,0.952,A better
+Local competition (intermediate vs global),Updating,K-UPD-HKO__primary,G-UPD-HO__primary,Ratings: R2,-0.00605901420850967,-0.06325497747967278,0.05013619209076631,0.449,no credible difference
+Complete-utterance evaluation (intermediate vs fully incremental),Context-fixed,K-HKO__primary,I-HO__primary,Production: total,1048.1589484999392,765.6318717353586,1393.485147388914,1.0,A better
+Complete-utterance evaluation (intermediate vs fully incremental),Context-fixed,K-HKO__primary,I-HO__primary,Production: which adjectives,683.2180821322765,493.8616575657314,888.6543511203078,1.0,A better
+Complete-utterance evaluation (intermediate vs fully incremental),Context-fixed,K-HKO__primary,I-HO__primary,Production: order,364.9408663676627,208.8188382979459,590.9079489927032,1.0,A better
+Complete-utterance evaluation (intermediate vs fully incremental),Context-fixed,K-HKO__primary,I-HO__primary,Ratings: canonical preference,0.16037788482121182,-0.06606608293315455,0.35966791374977153,0.876,no credible difference
+Complete-utterance evaluation (intermediate vs fully incremental),Context-fixed,K-HKO__primary,I-HO__primary,Ratings: context gradient,0.0448321495095707,-0.24025458689009482,0.35974007410236547,0.586,no credible difference
+Complete-utterance evaluation (intermediate vs fully incremental),Context-fixed,K-HKO__primary,I-HO__primary,Ratings: R2,0.056793536449238194,-0.022737588196448957,0.13528701218440103,0.881,no credible difference
+Complete-utterance evaluation (intermediate vs fully incremental),Updating,K-UPD-HKO__primary,I-UPD-HO__primary,Production: total,1024.198804543654,746.4819803536041,1366.4055769397876,1.0,A better
+Complete-utterance evaluation (intermediate vs fully incremental),Updating,K-UPD-HKO__primary,I-UPD-HO__primary,Production: which adjectives,661.7361825274721,476.76145839116424,862.8270949882543,1.0,A better
+Complete-utterance evaluation (intermediate vs fully incremental),Updating,K-UPD-HKO__primary,I-UPD-HO__primary,Production: order,362.4626220161819,206.88264240122624,588.5555272788196,1.0,A better
+Complete-utterance evaluation (intermediate vs fully incremental),Updating,K-UPD-HKO__primary,I-UPD-HO__primary,Ratings: canonical preference,0.1608457060296905,-0.06124095324437467,0.35848753501655806,0.882,no credible difference
+Complete-utterance evaluation (intermediate vs fully incremental),Updating,K-UPD-HKO__primary,I-UPD-HO__primary,Ratings: context gradient,0.039679344836667296,-0.23635832329818732,0.3404756601354907,0.589,no credible difference
+Complete-utterance evaluation (intermediate vs fully incremental),Updating,K-UPD-HKO__primary,I-UPD-HO__primary,Ratings: R2,0.05700066022690193,-0.018605049440652253,0.13260407599442983,0.892,no credible difference

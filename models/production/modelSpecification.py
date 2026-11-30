@@ -5,6 +5,7 @@ functions for the production experiment. It is a pure library with no CLI or
 side effects — use run_inference.py as the entry point.
 """
 import os
+from pathlib import Path
 import pandas as pd
 import numpy as np
 import jax.numpy as jnp
@@ -2513,8 +2514,50 @@ def principled_terminal_path_components_from_features(log_target, salience, alph
     return alpha * log_target + lambda_salience * chosen_salience, norms, floor
 
 
+SALIENCE_MODES = ("primary", "baseline", "free")
+
+
+def salience_mode() -> str:
+    """Salience definition for the precomputed features, set by ADJ_SALIENCE_MODE.
+
+    "primary" adds the display contrast of each property to its fixed baseline;
+    "baseline" keeps the fixed baseline only; "free" adds the scene variation of
+    each property to colour and form baselines that are estimated (size = 0).
+    """
+    mode = os.environ.get("ADJ_SALIENCE_MODE", "primary")
+    if mode not in SALIENCE_MODES:
+        raise ValueError(f"ADJ_SALIENCE_MODE must be one of {SALIENCE_MODES}, not {mode!r}")
+    return mode
+
+
+def scene_variation(table) -> np.ndarray:
+    """Normalised entropy of each property's values over the six objects (size, colour, form).
+
+    It describes how much a property varies in the scene, whichever object is the target.
+    """
+    out = np.empty((len(table), 3))
+    for j, key in enumerate(("size", "color", "form")):
+        values = table[[f"{key}_{c}" for c in "ABCDEF"]].astype(str).to_numpy()
+        for i, row in enumerate(values):
+            _, counts = np.unique(row, return_counts=True)
+            p = counts / counts.sum()
+            out[i, j] = -(p * np.log(p)).sum() / np.log(len(row))
+    return out
+
+
+def scene_variation_for_encoded(encoded) -> np.ndarray:
+    """Scene variation in the row order of an encoded production input (its .csv sibling)."""
+    import pandas as pd
+    path = Path(str(encoded).replace("_encoded.npz", ".csv"))
+    table = pd.read_csv(path).sort_values("canonical_row_position")
+    if not np.array_equal(table.canonical_row_position.to_numpy(), np.arange(len(table))):
+        raise ValueError(f"{path}: rows do not match the encoded order")
+    return scene_variation(table)
+
+
 def precompute_principled_discovery_features(
     states, is_sharp, *, recursive, color_semval=0.59, form_semval=0.50,
+    scene_variation=None,
 ):
     """Precompute the fixed F0 semantics for unique encoded scenes.
 
@@ -2528,9 +2571,23 @@ def precompute_principled_discovery_features(
     log_target = jax.jit(jax.vmap(lambda scene: principled_prefix_log_listeners(
         scene, color_semval=color_semval, form_semval=form_semval, recursive=recursive,
     )))(unique)[inverse]
-    salience = jax.jit(jax.vmap(_visual_salience_scores))(
-        jnp.asarray(scene_array), jnp.asarray(is_sharp, dtype=jnp.float64),
-    )
+    if salience_mode() == "free":
+        # Scene variation only; the estimated baselines are added inside the model.
+        if scene_variation is None:
+            raise ValueError("ADJ_SALIENCE_MODE=free requires scene_variation")
+        variation = jnp.asarray(scene_variation, dtype=jnp.float64)
+        if variation.shape != (len(scene_array), 3):
+            raise ValueError("scene_variation must have one row of three values per display")
+        salience = variation - variation.mean(axis=1, keepdims=True)
+    elif salience_mode() == "baseline":
+        # Availability as a fixed preference per property only: the display contrast,
+        # which overlaps with informativeness, is left out.
+        base = BASE_VISUAL_SALIENCE - jnp.mean(BASE_VISUAL_SALIENCE)
+        salience = jnp.broadcast_to(base.astype(jnp.float64), (len(scene_array), 3))
+    else:
+        salience = jax.jit(jax.vmap(_visual_salience_scores))(
+            jnp.asarray(scene_array), jnp.asarray(is_sharp, dtype=jnp.float64),
+        )
     stop_load = jax.vmap(_salience_continuation_load)(salience)
     return {"log_target": log_target, "salience": salience, "stop_load": stop_load}
 
@@ -5824,6 +5881,18 @@ def _make_discovery_model(
                 dist.HalfNormal(priors["lambda_salience_scale"]),
             )
         )
+        # Availability in ADJ_SALIENCE_MODE=free: colour and form baselines estimated
+        # relative to size (0), added to the scene variation of each property.
+        # The baselines are in utility units; lambda_salience weights the scene variation only,
+        # so that the two are identified separately. Without salience, both are removed.
+        if (salience_mode() == "free" and precomputed_features is not None
+                and not drop_prefix_salience):
+            base = jnp.stack([jnp.asarray(0.0),
+                              numpyro.sample("salience_base_colour", dist.Normal(0.0, 2.0)),
+                              numpyro.sample("salience_base_form", dist.Normal(0.0, 2.0))])
+            salience_base = base - base.mean()
+        else:
+            salience_base = None
         rho_salience_stop = numpyro.sample(
             "rho_salience_stop",
             dist.HalfNormal(priors["rho_salience_stop_scale"]),
@@ -6102,10 +6171,17 @@ def _make_discovery_model(
                     lambda_order_planning=lambda_order_planning,
                 )
             else:
+                salience_weight = lambda_salience
+                if salience_base is not None:
+                    salience = lambda_salience * precomputed_features["salience"] + salience_base
+                    precomputed_features = {
+                        **precomputed_features, "salience": salience,
+                        "stop_load": jax.vmap(_salience_continuation_load)(salience)}
+                    salience_weight = jnp.asarray(1.0)
                 probs = precomputed_principled_discovery_probabilities(
                     precomputed_features, sufficient_dim, has_one_word_solution,
                     is_sharp, is_colour_sufficient, alpha_per_trial, beta_order,
-                    kappa_per_trial, lambda_salience, rho_salience_stop,
+                    kappa_per_trial, salience_weight, rho_salience_stop,
                     lambda_sufficient_single, lambda_reliability_form,
                     lambda_three_word_penalty, lambda_size_reliability_single_bonus,
                     lambda_size_reliability_form_pair_tradeoff, epsilon,

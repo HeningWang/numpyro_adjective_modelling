@@ -1,15 +1,16 @@
 """Tidy table of the matched contrasts of the production models.
 
 The reference model is the intermediate speaker with participant-specific kappa
-(K-HKO) and primary salience (property baseline plus display contrast); the global
+(K-HKO) and the salience definition of the inputs; the global
 and fully incremental speakers (G-HO, I-HO) use the same components with one kappa.
 Each row is one contrast A minus B (positive values favour A, the model with the
 component named in the contrast) on one measure: which adjectives speakers produce
 (length and set given length), their order (order given set), rated canonical
 preference, rated context gradient or variance explained in the ratings. Production
-values are participant-bootstrap ELPD differences; rating values are reductions in
-the absolute error (logits) of the cross-task predictions (replication study) and
-differences in R2 under a linear link fitted on the original study.
+values are participant-bootstrap ELPD differences. Rating predictions for the
+replication study are mapped onto the rating scale by a linear link fitted on the
+original study; rating values are reductions in the summed absolute error (logits)
+of the per-pair preference level and context gradient, and differences in R2.
 
 All inputs share one layout: factors/{model}__{label}_pointwise_factors.csv and
 slider/{label}/{model}_cells.csv, with labels primary, no_order, no_info, no_sal.
@@ -22,14 +23,32 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from rating_link_transfer import test_errors
-from robustness_utils import bootstrap_totals
+from rating_link_transfer import logit, test_errors
 
 SEED = 20261110
 DRAWS = 20_000
 ARCHITECTURES = {"G": "Global", "K": "Intermediate", "I": "Fully incremental"}
 MODELS = {"G": ("G-HO", "G-UPD-HO"), "K": ("K-HKO", "K-UPD-HKO"), "I": ("I-HO", "I-UPD-HO")}
 PAIRS = ("dimension_color", "dimension_form", "color_form")
+# A difference is credible when one model predicts better with posterior probability
+# above this value; intervals are the matching central intervals (90%).
+CREDIBLE = .95
+QUANTILES = (1 - CREDIBLE, CREDIBLE)
+
+
+def participant_bootstrap(totals: np.ndarray, draws: int = DRAWS, seed: int = SEED,
+                          batch: int = 5000) -> np.ndarray:
+    """Bayesian bootstrap of summed participant totals: Dirichlet(1, ..., 1) weights."""
+    rng = np.random.default_rng(seed)
+    samples = [len(totals) * (rng.dirichlet(np.ones(len(totals)), size=min(batch, draws - start)) @ totals)
+               for start in range(0, draws, batch)]
+    return np.concatenate(samples)
+
+
+def summary(estimate: float, samples: np.ndarray) -> dict[str, float]:
+    lower, upper = np.quantile(samples, QUANTILES)
+    return dict(estimate=float(estimate), lower=float(lower), upper=float(upper),
+                probability_positive=float((samples > 0).mean()))
 
 
 def cell(model: str, label: str) -> tuple[str, str, str]:
@@ -82,32 +101,55 @@ def production(directory: Path, a: tuple, b: tuple) -> dict[str, dict]:
     out = {}
     for measure, diff in (("Production: total", total), ("Production: which adjectives", content),
                           ("Production: order", order)):
-        boot = bootstrap_totals(diff.groupby(fa.id).sum(), draws=DRAWS, seed=SEED)
-        out[measure] = dict(estimate=boot["estimate_elpd"], lower=boot["credible_lower_95"],
-                            upper=boot["credible_upper_95"])
+        totals = diff.groupby(fa.id).sum().to_numpy()
+        out[measure] = summary(totals.sum(), participant_bootstrap(totals))
     return out
 
 
-def rating_summaries(cells: pd.DataFrame, shares: np.ndarray) -> dict[str, np.ndarray]:
-    """Average preference and context gradient (logits) for rows of cell-level shares."""
-    logits = np.log(shares / (1 - shares))
-    replication = (cells.study == "replication").to_numpy()
-    gradients = []
+def linked_replication(slider: Path, model: str, label: str):
+    """Replication cells, their predicted logits per draw and the observed logits.
+
+    Each draw is mapped onto the rating scale by the linear link fitted on the original
+    study, the same link as for R2, so predicted and observed summaries share one scale.
+    """
+    cells = pd.read_csv(slider / label / f"{model}_cells.csv")
+    predicted = logit(np.load(slider / label / f"{model}_cell_draws.npy"))
+    observed = logit(cells.observed.to_numpy())
+    train = (cells.study == "original").to_numpy()
+    linked = np.stack([np.polyval(np.polyfit(draw[train], observed[train], 1), draw[~train])
+                       for draw in predicted])
+    return cells[~train].reset_index(drop=True), linked, observed[~train]
+
+
+def rating_summaries(cells: pd.DataFrame, logits: np.ndarray) -> dict[str, np.ndarray]:
+    """Preference level and context gradient of each pair (logits) for rows of logits.
+
+    The level of a pair is its mean preference for the conventional order; the gradient
+    is that preference where the first property alone identifies the target minus where
+    the second property alone does.
+    """
+    levels, gradients = [], []
     for pair in PAIRS:
-        in_pair = replication & (cells.combination == pair).to_numpy()
-        first = logits[:, in_pair & (cells.relevant_property == "first").to_numpy()].mean(axis=1)
-        second = logits[:, in_pair & (cells.relevant_property == "second").to_numpy()].mean(axis=1)
-        gradients.append(first - second)
-    return {"Ratings: canonical preference": logits[:, replication].mean(axis=1),
-            "Ratings: context gradient": np.mean(gradients, axis=0)}
+        in_pair = (cells.combination == pair).to_numpy()
+        first = in_pair & (cells.relevant_property == "first").to_numpy()
+        second = in_pair & (cells.relevant_property == "second").to_numpy()
+        levels.append(logits[:, in_pair].mean(axis=1))
+        gradients.append(logits[:, first].mean(axis=1) - logits[:, second].mean(axis=1))
+    return {"Ratings: canonical preference": np.stack(levels, axis=1),
+            "Ratings: context gradient": np.stack(gradients, axis=1)}
 
 
 def rating_errors(slider: Path, model: str, label: str) -> dict[str, np.ndarray]:
-    """Absolute distance of each predicted summary from its observed value, per draw."""
-    cells = pd.read_csv(slider / label / f"{model}_cells.csv")
-    predicted = rating_summaries(cells, np.load(slider / label / f"{model}_cell_draws.npy"))
-    observed = rating_summaries(cells, cells.observed.to_numpy()[None, :])
-    return {measure: np.abs(predicted[measure] - observed[measure][0]) for measure in predicted}
+    """Absolute distance of each linked summary from its observed value, per draw.
+
+    Errors are summed over the three pairs, so that a model cannot offset an overshoot
+    in one pair against an undershoot in another.
+    """
+    cells, linked, observed = linked_replication(slider, model, label)
+    predicted = rating_summaries(cells, linked)
+    target = rating_summaries(cells, observed[None, :])
+    return {measure: np.abs(predicted[measure] - target[measure]).sum(axis=1)
+            for measure in predicted}
 
 
 def test_r_squared(slider: Path, model: str, label: str) -> np.ndarray:
@@ -123,8 +165,7 @@ def ratings(slider: Path, a: tuple, b: tuple) -> dict[str, dict]:
     diffs["Ratings: R2"] = test_r_squared(slider, a[0], a[2]) - test_r_squared(slider, b[0], b[2])
     out = {}
     for measure, diff in diffs.items():
-        lower, upper = np.quantile(diff, [.025, .975])
-        out[measure] = dict(estimate=float(diff.mean()), lower=float(lower), upper=float(upper))
+        out[measure] = summary(diff.mean(), diff)
     return out
 
 
@@ -144,8 +185,8 @@ def main() -> None:
                              model_a="__".join(spec["a"][:2]), model_b="__".join(spec["b"][:2]),
                              measure=measure, **value))
     table = pd.DataFrame(rows)
-    table["credible"] = np.where(table.lower > 0, "A better",
-                                 np.where(table.upper < 0, "B better", "no credible difference"))
+    table["credible"] = np.select([table.lower > 0, table.upper < 0],
+                                  ["A better", "B better"], "no credible difference")
     args.output.parent.mkdir(parents=True, exist_ok=True)
     table.to_csv(args.output, index=False)
 

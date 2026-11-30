@@ -9,7 +9,9 @@ read with and without the convention and the availability preference.
 Salience follows the production model: a fixed property baseline plus the
 display contrast of each property, centred across properties. In the pragmatic
 listener, each object is in turn treated as the intended referent, so the
-display contrast is computed with that object as the target.
+display contrast is computed with that object as the target. With
+ADJ_SALIENCE_MODE=baseline, salience is the centred baseline alone, the same
+for every referent and scene.
 """
 from __future__ import annotations
 
@@ -49,6 +51,9 @@ class Weights:
 def referent_salience(scene: jnp.ndarray, is_sharp: float) -> jnp.ndarray:
     """Salience scores (size, colour, form) with each object as the target."""
     n = scene.shape[0]
+    if ms.salience_mode() == "baseline":
+        base_scores = ms.BASE_VISUAL_SALIENCE - jnp.mean(ms.BASE_VISUAL_SALIENCE)
+        return jnp.broadcast_to(base_scores.astype(jnp.float64), (n, 3))
 
     def one(o: jnp.ndarray) -> jnp.ndarray:
         index = jnp.arange(n)
@@ -193,6 +198,7 @@ def main(args: argparse.Namespace) -> None:
     pool(pd.DataFrame(rows), keys + ["metric"]).to_csv(args.output / "context_summary_overall.csv", index=False)
     pool(pd.DataFrame(paired), ["contrast"] + keys).to_csv(args.output / "paired_contrasts_overall.csv", index=False)
     receipt = dict(complete=True, seconds=time.monotonic() - start, backend=jax.default_backend(),
+                   salience_mode=ms.salience_mode(),
                    weights=weights.__dict__, scene_files=len(files),
                    scenes_per_file=args.scenes_per_file, checks=checks)
     (args.output / "receipt.json").write_text(json.dumps(receipt, indent=2) + "\n")

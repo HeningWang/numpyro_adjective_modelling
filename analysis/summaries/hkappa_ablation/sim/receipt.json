@@ -1,10 +1,11 @@
 {
   "complete": true,
-  "seconds": 455.8265295960009,
+  "seconds": 444.6080775987357,
   "backend": "gpu",
+  "salience_mode": "baseline",
   "weights": {
-    "beta": 2.8482661126741884,
-    "salience": 2.813340956138707,
+    "beta": 2.8556667604250654,
+    "salience": 2.9338682087205306,
     "is_sharp": 1.0
   },
   "scene_files": 24,
